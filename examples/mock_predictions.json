@@ -1,0 +1,162 @@
+[
+  {
+    "task_id": "seed_001",
+    "action_type": "click",
+    "point": {
+      "x": 126.0,
+      "y": 89.0
+    }
+  },
+  {
+    "task_id": "seed_002",
+    "action_type": "click",
+    "point": {
+      "x": 196.0,
+      "y": 125.0
+    }
+  },
+  {
+    "task_id": "seed_003",
+    "action_type": "click",
+    "point": {
+      "x": 266.0,
+      "y": 161.0
+    }
+  },
+  {
+    "task_id": "seed_004",
+    "action_type": "click",
+    "point": {
+      "x": 56.0,
+      "y": 197.0
+    }
+  },
+  {
+    "task_id": "seed_005",
+    "action_type": "click",
+    "point": {
+      "x": 126.0,
+      "y": 53.0
+    }
+  },
+  {
+    "task_id": "seed_006",
+    "action_type": "click",
+    "point": {
+      "x": 196.0,
+      "y": 89.0
+    }
+  },
+  {
+    "task_id": "seed_007",
+    "action_type": "click",
+    "point": {
+      "x": 266.0,
+      "y": 125.0
+    }
+  },
+  {
+    "task_id": "seed_008",
+    "action_type": "click",
+    "point": {
+      "x": 56.0,
+      "y": 161.0
+    }
+  },
+  {
+    "task_id": "seed_009",
+    "action_type": "click",
+    "point": {
+      "x": 126.0,
+      "y": 197.0
+    }
+  },
+  {
+    "task_id": "seed_010",
+    "action_type": "click",
+    "point": {
+      "x": 196.0,
+      "y": 53.0
+    }
+  },
+  {
+    "task_id": "seed_011",
+    "action_type": "click",
+    "point": {
+      "x": 266.0,
+      "y": 89.0
+    }
+  },
+  {
+    "task_id": "seed_012",
+    "action_type": "click",
+    "point": {
+      "x": 56.0,
+      "y": 125.0
+    }
+  },
+  {
+    "task_id": "seed_013",
+    "action_type": "click",
+    "point": {
+      "x": 126.0,
+      "y": 161.0
+    }
+  },
+  {
+    "task_id": "seed_014",
+    "action_type": "click",
+    "point": {
+      "x": 196.0,
+      "y": 197.0
+    }
+  },
+  {
+    "task_id": "seed_015",
+    "action_type": "click",
+    "point": {
+      "x": 266.0,
+      "y": 53.0
+    }
+  },
+  {
+    "task_id": "seed_016",
+    "action_type": "click",
+    "point": {
+      "x": 56.0,
+      "y": 89.0
+    }
+  },
+  {
+    "task_id": "seed_017",
+    "action_type": "click",
+    "point": {
+      "x": 126.0,
+      "y": 125.0
+    }
+  },
+  {
+    "task_id": "seed_018",
+    "action_type": "click",
+    "point": {
+      "x": 196.0,
+      "y": 161.0
+    }
+  },
+  {
+    "task_id": "seed_019",
+    "action_type": "click",
+    "point": {
+      "x": 266.0,
+      "y": 197.0
+    }
+  },
+  {
+    "task_id": "seed_020",
+    "action_type": "click",
+    "point": {
+      "x": 1,
+      "y": 1
+    }
+  }
+]
